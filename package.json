@@ -1,0 +1,55 @@
+{
+  "name": "@ampup/chat-widget",
+  "version": "0.2.0",
+  "description": "Drop-in AI voice chat widget powered by ElevenLabs with a custom overlay UI",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    },
+    "./styles.css": "./dist/styles.css"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsup && cp src/styles.css dist/styles.css",
+    "dev": "tsup --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-dom": ">=18.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.0.0"
+  },
+  "keywords": [
+    "elevenlabs",
+    "chat-widget",
+    "voice-agent",
+    "ai-chat",
+    "react"
+  ],
+  "publishConfig": {
+    "access": "restricted"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ampup-ai/ampup-widget"
+  },
+  "dependencies": {
+    "@elevenlabs/react": "^0.14.0"
+  }
+}
